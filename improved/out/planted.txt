@@ -1,0 +1,7 @@
+CAUGHT  P1 intensive = medium or high: failed checks T1, T2, T6, T8
+CAUGHT  P2 employment years swapped: failed checks T1, T2, T9
+CAUGHT  P3 unstandardized coefficient: failed checks T3, T4
+CAUGHT  P4 blank vertical range dropped: failed checks T1, T2, then stop: (chain.InputError: the regressors are collinear in this sample (a dummy with no cases?))
+CAUGHT  P5 weights ignored: failed checks T4
+CAUGHT  P6 machinery grouped into other: failed checks T1, T2, then stop: (chain.InputError: the regressors are collinear in this sample (a dummy with no cases?))
+6 of 6 planted errors caught

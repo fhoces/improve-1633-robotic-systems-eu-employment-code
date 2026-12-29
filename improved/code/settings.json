@@ -1,0 +1,162 @@
+{
+ "_about": "Settings for Table 4-3 of the 2015 final report (EMS 2009). Each switch names its place in the report. Column names are placeholders: set them to the names in the EMS file.",
+ "columns": {
+  "firm_id": "firm_id",
+  "country": "country",
+  "nace": "nace_div",
+  "emp_new": "emp_2008",
+  "emp_old": "emp_2006",
+  "turn_new": "turnover_2008",
+  "turn_old": "turnover_2006",
+  "inputs_new": "inputs_2008",
+  "robot_use": "robot_use",
+  "robot_extent": "robot_extent",
+  "export_share": "export_share",
+  "newprod_share": "newprod_share",
+  "competition": "main_competition_factor",
+  "founded": "founding_year",
+  "weight": "weight"
+ },
+ "codes": {
+  "robot_use_yes": [
+   1
+  ],
+  "robot_use_no": [
+   0
+  ],
+  "extent_low": [
+   1
+  ],
+  "extent_medium": [
+   2
+  ],
+  "extent_high": [
+   3
+  ],
+  "competition_price": [
+   1
+  ],
+  "competition_quality": [
+   2
+  ],
+  "competition_other": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "countries": {
+  "reference": "DE",
+  "dummies": [
+   "AT",
+   "CH",
+   "NL",
+   "FR",
+   "DK",
+   "ES"
+  ],
+  "_place": "Table 1-1 page 19; Table 4-3 note (1)"
+ },
+ "sectors": {
+  "_place": "Table 4-3 row labels (NACE Rev. 1.1 divisions); weights page 20 name divisions 15-37",
+  "reference": "machinery",
+  "groups": {
+   "machinery": [
+    29
+   ],
+   "food": [
+    15,
+    16
+   ],
+   "chemical": [
+    24
+   ],
+   "rubber_plastic": [
+    25
+   ],
+   "metal": [
+    27,
+    28
+   ],
+   "electrical": [
+    30,
+    31,
+    32,
+    33
+   ],
+   "transport": [
+    34,
+    35
+   ]
+  },
+  "other_name": "other",
+  "other_range": [
+   15,
+   37
+  ]
+ },
+ "survey_year": 2009,
+ "switches": {
+  "dv_form": "ln",
+  "model": "positive",
+  "intensive": "high",
+  "extent_blank_user": "missing",
+  "size_year": "new",
+  "vr_fill": "mean",
+  "newprod_blank": "mean",
+  "turnover_trend": "annual_compound",
+  "age_floor": 1,
+  "weighted": false
+ },
+ "constructs": {
+  "Country": [
+   "AT",
+   "CH",
+   "NL",
+   "FR",
+   "DK",
+   "ES"
+  ],
+  "Firm size": [
+   "ln_size"
+  ],
+  "Sector": [
+   "sec_food",
+   "sec_chemical",
+   "sec_rubber_plastic",
+   "sec_metal",
+   "sec_electrical",
+   "sec_transport",
+   "sec_other"
+  ],
+  "Export": [
+   "ln_export",
+   "no_export"
+  ],
+  "Vertical range": [
+   "vr",
+   "missing_vr"
+  ],
+  "Strategy": [
+   "comp_price",
+   "comp_quality"
+  ],
+  "Firm age": [
+   "ln_age"
+  ],
+  "New products": [
+   "ln_newprod",
+   "no_newprod"
+  ],
+  "Turnover": [
+   "turnover_trend"
+  ],
+  "Intensive robot use": [
+   "intensive"
+  ]
+ },
+ "main_row": "intensive",
+ "input_file": "ems2009_firms.csv"
+}

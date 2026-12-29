@@ -1,0 +1,25 @@
+switch	option chosen	other options	place in the report	why
+countries	AT, DK, FR, DE, ES, CH, NL; reference Germany	(set in settings)	Table 1-1 (page 19); Table 4-3 note (1)	the seven countries of the study
+emp_years (columns emp_new, emp_old)	employees 2008 against 2006	2009 against 2007 (TableAnnex 12 and 13 titles)	pages 24 and 55; questionnaire, TableAnnex 4 (page 76)	text and questionnaire agree; the annex titles read as a slip
+growth	100 x (E2008 - E2006) / E2006	(fraction gives the same standardized coefficient)	page 24	"calculated as the percentage of change compared to 2006"
+dv_form	ln(growth), growth > 0	ln1p = ln(1 + growth)	page 24; Table 4-3 title	"logarithm of positive employment growth"
+zero growth	left out of both models	none in the code	page 24 and footnote 14 (page 56); update, page 57	ln 0 is undefined; the update keeps "enterprises which show only positive growth"
+model	positive (main output); negative is TableAnnex 13 model 2	negative	TableAnnex 13	the split by the sign of growth
+intensive	extent "high" only = 1; low, medium and non-users = 0	medium_high	page 21; page 34; Table 4-3 note (4)	"compared to no or only partial use"; "medium" is "partly utilized"
+extent_blank_user	robot user with a blank extent = missing	zero	not stated	a user of unknown intensity cannot be put in either group
+size_year	ln(employees 2008)	old = 2006	page 23	the year is not stated; 2008 is the survey's current year
+sectors	NACE Rev. 1.1 groups as labelled in Table 4-3; machinery (29) reference; other = all other divisions 15 to 37	(set in settings)	Table 4-3 rows; page 20	the table labels are Rev. 1.1 numbers, although page 20 also names Rev. 2
+export	ln(export share %) for exporters; 0 and no_export = 1 for non-exporters; blank = missing	none in the code	pages 23 and 24	"a binary variable identifies non-exporting firms"
+vr_fill	vertical range (T2008 - inputs) / T2008; blank filled with the mean of firms with a value, missing_vr = 1	zero	page 23; Table 4-3 "Control for missing information"; footnote 12 (page 51)	the table carries a control for missing information on this construct
+newprod_blank	ln(share with new products %); share 0: ln 0 and no_new = 1; blank: mean ln of firms with a positive share	drop	TableAnnex 13 "Share with new products (Ln. + Missing)"	"+ Missing" read as blanks kept, filled
+strategy	price = 1, quality = 1, any other main competition factor = reference; blank = missing	(codes in settings)	Table 4-3 note (3)	"other prior competition factor"
+age_floor	age = 2009 - founding year, at least 1; ln(age)	(number in settings)	Table 4-3 "Ln. of age of firm"	ln 0 is undefined for firms founded in the survey year
+turnover_trend	annual compound percentage, 100 x ((T2008 / T2006)^(1/2) - 1), not logged	simple = 100 x (T2008 - T2006) / T2006 / 2	page 55	the report gives the turnover trend as an annual percentage over 2006 to 2008
+weighted	no (2015 report); yes (2016 update, settings-2012-update.json)	true or false	page 20; update Table 4-3 note	the report's table does not say weighted; weighted runs were "additionally" run
+coefficient	standardized: b x sd(x) / sd(y) on the model sample; weighted sd when weighted	none	page 51 (section 4.1)	"Besides the standardized regression coefficient"; the constant has no coefficient
+Sig.	two-sided t-test, classical OLS (WLS) errors	none	Table 4-3 note	no robust errors stated
+construct column	R2(full) - R2(without the construct), F-change p	none	page 51; Table 4-3 "(change in R2/sig.)"	order of entry not stated; "added last" is the reading that needs no order
+cases kept	listwise on all model variables after the two fills; no trimming	none	page 24	"numbers of observations have been reduced" for item nonresponse
+corrected R2	adjusted R2	none	Table 4-3	the usual meaning
+N 1,260 against 1,261	not resolved	none	Table 4-3 against page 55	no switch can choose it
+precision	double	none	not stated	

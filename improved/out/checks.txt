@@ -1,0 +1,20 @@
+# Checks on made-up EMS-like files (test/make_fake.py). Made-up data give no number of the report; nothing here is compared with it.
+# Command: python3 test/run_tests.py code <scratch>; planted errors: python3 test/planted.py code <scratch> (out/planted.txt)
+PASS  T1 hand case, 8 firms  0 of 38 values differ; SI firm dropped: True; []
+PASS  T2 built against truth  rows 3228 and 3228; blanks that differ 0; largest gap 0.00e+00 over 26 variables
+PASS  T3 betas, Sig. and corrected R2 against statsmodels  intensive beta 0.019768 vs 0.019768; largest beta gap 5.8e-16, Sig. gap 1.4e-14; corrected R2 0.163663 vs 0.163663; N 1269
+PASS  T4 weighted betas against statsmodels WLS  intensive 0.043125 vs 0.043125 (unweighted 0.019768); largest gap 1.4e-15
+PASS  T5 construct R2 changes and F-change Sig.  largest gap 3.3e-16 over 10 constructs; intensive Sig. 0.447040 vs 0.447040
+PASS  T6 recovery, 15845 firms in the model  intensive b 0.288 (true 0.25, se 0.042); largest |z| 1.30 over 9 coefficients
+PASS  T7 clear stops  missing file: exit 1; missing column stops: True
+PASS  T8 switches  intensive firms 332 (high) vs 773 (medium or high); all model firms grew: True
+PASS  T9 settings of the 2016 update run  N 1137; intensive beta 0.048; 24 regressors
+9 of 9 checks passed
+
+CAUGHT  P1 intensive = medium or high: failed checks T1, T2, T6, T8
+CAUGHT  P2 employment years swapped: failed checks T1, T2, T9
+CAUGHT  P3 unstandardized coefficient: failed checks T3, T4
+CAUGHT  P4 blank vertical range dropped: failed checks T1, T2, then stop: (chain.InputError: the regressors are collinear in this sample (a dummy with no cases?))
+CAUGHT  P5 weights ignored: failed checks T4
+CAUGHT  P6 machinery grouped into other: failed checks T1, T2, then stop: (chain.InputError: the regressors are collinear in this sample (a dummy with no cases?))
+6 of 6 planted errors caught
