@@ -5,8 +5,8 @@
 | Study | Analysis of the impact of robotic systems on employment in the European Union. Final report |
 | Authors | Angela Jäger, Cornelius Moll, Oliver Som, Christoph Zanker (Fraunhofer ISI), Steffen Kinkel, Ralph Lichtner (Karlsruhe University of Applied Sciences), for the European Commission, DG CONNECT, 2015 |
 | Version used | Final report, Publications Office of the European Union, 2015, https://doi.org/10.2759/516348; and its 2012 data update (2016), https://publica.fraunhofer.de/handle/publica/298206 |
-| Census score before | 3 of 7: method described with no materials: data and sample in full, variables, calculation and cases kept in part; the survey data are not published and no code is posted |
-| Census score after | 4 of 7: code written from the report, from the firm-level survey records to Table 4-3, tested on made-up files; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described with no materials: data and sample in full, variables, calculation and cases kept in part; the survey data are not published and no code is posted |
+| Census score after | 3 of 6: code written from the report, from the firm-level survey records to Table 4-3, tested on made-up files; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 5.65 dollars at API list prices: 3.24 for the searches, the code and its checks and 2.41 for the second check and this repository |
